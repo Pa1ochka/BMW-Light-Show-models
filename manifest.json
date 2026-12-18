@@ -1,10 +1,60 @@
 {
   "version": 1,
   "models": [
-    {"id":"street-coupe-dengo","name":"Street Coupe (low-poly)","body":"*","author":"kayquer","license":"CC0 1.0","source":"https://github.com/kayquer/rally-cars-low-poly-3d-models","url":"https://raw.githubusercontent.com/kayquer/rally-cars-low-poly-3d-models/main/models/street_coupe_dengo.glb","size":170872,"sha256":"e3bb2cc16de4884c26a548b48b5ac8df40dc8d38cbe251bb9f22f0e2f4e78fe0"},
-    {"id":"street-hatchback-bombom","name":"Street Hatchback (low-poly)","body":"*","author":"kayquer","license":"CC0 1.0","source":"https://github.com/kayquer/rally-cars-low-poly-3d-models","url":"https://raw.githubusercontent.com/kayquer/rally-cars-low-poly-3d-models/main/models/street_hatchback_bombom.glb","size":162124,"sha256":"25faaa05984d7aeac3f7ddbb8a89e1a239dcef0485958289b1814e8a53486082"},
-    {"id":"street-wagon-rapadura","name":"Street Wagon (low-poly)","body":"*","author":"kayquer","license":"CC0 1.0","source":"https://github.com/kayquer/rally-cars-low-poly-3d-models","url":"https://raw.githubusercontent.com/kayquer/rally-cars-low-poly-3d-models/main/models/street_wagon_rapadura.glb","size":173032,"sha256":"592cf43bdadae2c127c5774a52759f5e511f5c80aac3512a925096f36182b0a4"},
-    {"id":"rally-sedan-candeia","name":"Sedan (low-poly)","body":"*","author":"kayquer","license":"CC0 1.0","source":"https://github.com/kayquer/rally-cars-low-poly-3d-models","url":"https://raw.githubusercontent.com/kayquer/rally-cars-low-poly-3d-models/main/models/rally_sedan_candeia.glb","size":217552,"sha256":"b65d9baf22cdf9cf235afed2b8f4e2857af619ceee1f5e01063b70620eb06b3f"},
-    {"id":"rally-suv-aracati","name":"SUV (low-poly)","body":"*","author":"kayquer","license":"CC0 1.0","source":"https://github.com/kayquer/rally-cars-low-poly-3d-models","url":"https://raw.githubusercontent.com/kayquer/rally-cars-low-poly-3d-models/main/models/rally_suv_aracati.glb","size":225836,"sha256":"7f9cf1c98a5ce633211394b79864a181d94c43b01c7e75a2ceab9d3ed97fb846"}
+    {
+      "id": "street-coupe-dengo",
+      "name": "Street Coupe (low-poly)",
+      "body": "*",
+      "author": "kayquer",
+      "license": "CC0 1.0",
+      "source": "https://github.com/kayquer/rally-cars-low-poly-3d-models",
+      "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/street_coupe_dengo.glb",
+      "size": 170872,
+      "sha256": "e3bb2cc16de4884c26a548b48b5ac8df40dc8d38cbe251bb9f22f0e2f4e78fe0"
+    },
+    {
+      "id": "street-hatchback-bombom",
+      "name": "Street Hatchback (low-poly)",
+      "body": "*",
+      "author": "kayquer",
+      "license": "CC0 1.0",
+      "source": "https://github.com/kayquer/rally-cars-low-poly-3d-models",
+      "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/street_hatchback_bombom.glb",
+      "size": 162124,
+      "sha256": "25faaa05984d7aeac3f7ddbb8a89e1a239dcef0485958289b1814e8a53486082"
+    },
+    {
+      "id": "street-wagon-rapadura",
+      "name": "Street Wagon (low-poly)",
+      "body": "*",
+      "author": "kayquer",
+      "license": "CC0 1.0",
+      "source": "https://github.com/kayquer/rally-cars-low-poly-3d-models",
+      "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/street_wagon_rapadura.glb",
+      "size": 173032,
+      "sha256": "592cf43bdadae2c127c5774a52759f5e511f5c80aac3512a925096f36182b0a4"
+    },
+    {
+      "id": "rally-sedan-candeia",
+      "name": "Sedan (low-poly)",
+      "body": "*",
+      "author": "kayquer",
+      "license": "CC0 1.0",
+      "source": "https://github.com/kayquer/rally-cars-low-poly-3d-models",
+      "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/rally_sedan_candeia.glb",
+      "size": 217552,
+      "sha256": "b65d9baf22cdf9cf235afed2b8f4e2857af619ceee1f5e01063b70620eb06b3f"
+    },
+    {
+      "id": "rally-suv-aracati",
+      "name": "SUV (low-poly)",
+      "body": "*",
+      "author": "kayquer",
+      "license": "CC0 1.0",
+      "source": "https://github.com/kayquer/rally-cars-low-poly-3d-models",
+      "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/rally_suv_aracati.glb",
+      "size": 225836,
+      "sha256": "7f9cf1c98a5ce633211394b79864a181d94c43b01c7e75a2ceab9d3ed97fb846"
+    }
   ]
 }
