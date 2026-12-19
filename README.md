@@ -32,4 +32,4 @@ GLB: glTF 2.0, один буфер, встроенные текстуры, до 
 | `bmw-f16.glb` | BMW X6 (F16) | F16, F86 | ddiaz-design | CC BY-NC-SA 4.0 | [Sketchfab](https://sketchfab.com/3d-models/2015-bmw-x6-f16-3e1551da01db4bfbb1ff6aa765cb4ff3) |
 | `bmw-f30.glb` | BMW 3 Series (F30) | F30, F35 | superscriptdev2 | CC BY 4.0 | [Sketchfab](https://sketchfab.com/3d-models/bmw-f30-3426109189ae47c8a61f0214ee3acd33) |
 | `bmw-f31.glb` | BMW 3 Series Touring (F31) | F31 | supercarmodels | CC BY 4.0 | [Sketchfab](https://sketchfab.com/3d-models/2014-bmw-3-series-f31-71746440f98d48ca9ea41ceeaa3504c7) |
-| `bmw-f32.glb` | BMW 4 Series Coupe (F32) | F32, F33, F36 | Game_mode | CC BY-NC 4.0 | [Sketchfab](https://sketchfab.com/3d-models/2015-bmw-4-series-435i-m-sport-coupe-f32-46f6d79ba7824f468010c7e6397caab4) |
+| `bmw-f32.glb` | BMW 4 Series Coupe (F32) | F33, F36 | Game_mode | CC BY-NC 4.0 | [Sketchfab](https://sketchfab.com/3d-models/2015-bmw-4-series-435i-m-sport-coupe-f32-46f6d79ba7824f468010c7e6397caab4) |

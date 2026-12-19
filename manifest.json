@@ -200,17 +200,6 @@
       "sha256": "41000ad08dd49e61081897a4f29f081d45454b3c67516d6ae14b15d0f2e3c2ad"
     },
     {
-      "id": "bmw-f32",
-      "body": "F32",
-      "name": "BMW 4 Series Coupe (F32)",
-      "author": "Game_mode",
-      "license": "CC BY-NC 4.0",
-      "source": "https://sketchfab.com/3d-models/2015-bmw-4-series-435i-m-sport-coupe-f32-46f6d79ba7824f468010c7e6397caab4",
-      "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f32.glb",
-      "size": 1477792,
-      "sha256": "cf9f1b308bf1cee823c86bd0aeeb1fd668a74c926839a452e6d1b0b692c57292"
-    },
-    {
       "id": "bmw-f33",
       "body": "F33",
       "name": "BMW 4 Series Coupe (F32)",
