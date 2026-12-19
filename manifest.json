@@ -10,7 +10,10 @@
       "source": "https://sketchfab.com/3d-models/bmw-5-series-f10-2010-2017-9eac54389f0541aba2dfd9c30d1cd5b7",
       "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f10.glb",
       "size": 4677364,
-      "sha256": "75d0af4c5ba19c93202f2794e62feeb2bed5a51ac0257f2c8759f0f27f9e5272"
+      "sha256": "75d0af4c5ba19c93202f2794e62feeb2bed5a51ac0257f2c8759f0f27f9e5272",
+      "bodies": [
+        "F10"
+      ]
     },
     {
       "id": "bmw-f46",
@@ -21,7 +24,10 @@
       "source": "https://sketchfab.com/3d-models/bmw-f46-2014-2022-28122bd30d8c4a1bb3984e2892e65eb2",
       "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f46.glb",
       "size": 9642632,
-      "sha256": "b0bd598ffe173c77315c8e550841ee33c6d98873d6257366a8913939f08d20f2"
+      "sha256": "b0bd598ffe173c77315c8e550841ee33c6d98873d6257366a8913939f08d20f2",
+      "bodies": [
+        "F46"
+      ]
     },
     {
       "id": "bmw-f01",
@@ -32,18 +38,11 @@
       "source": "https://sketchfab.com/3d-models/bmw-7-series-sedan-f01-ae06612d010344ea90d958b0af38deb7",
       "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f01.glb",
       "size": 1763240,
-      "sha256": "f352d7c38c762f63eabad76cae57d4322167683dcb119b071600307f741b04c7"
-    },
-    {
-      "id": "bmw-f02",
-      "body": "F02",
-      "name": "BMW 7 Series (F01)",
-      "author": "Car2022",
-      "license": "CC BY 4.0",
-      "source": "https://sketchfab.com/3d-models/bmw-7-series-sedan-f01-ae06612d010344ea90d958b0af38deb7",
-      "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f01.glb",
-      "size": 1763240,
-      "sha256": "f352d7c38c762f63eabad76cae57d4322167683dcb119b071600307f741b04c7"
+      "sha256": "f352d7c38c762f63eabad76cae57d4322167683dcb119b071600307f741b04c7",
+      "bodies": [
+        "F01",
+        "F02"
+      ]
     },
     {
       "id": "bmw-f06",
@@ -54,7 +53,10 @@
       "source": "https://sketchfab.com/3d-models/2015-bmw-6-series-gran-coupe-f06-87dedbcfccaf4a77a22637f1af50a133",
       "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f06.glb",
       "size": 5895548,
-      "sha256": "b1416da584af212d8c9ade30c75f1cc8f513745e2abf29e321bc9da4a23220a8"
+      "sha256": "b1416da584af212d8c9ade30c75f1cc8f513745e2abf29e321bc9da4a23220a8",
+      "bodies": [
+        "F06"
+      ]
     },
     {
       "id": "bmw-f13",
@@ -65,18 +67,11 @@
       "source": "https://sketchfab.com/3d-models/bmw-m6-coupe-f13-7ce498e8b9d74fd5afd362b95aa980ce",
       "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f13.glb",
       "size": 7121304,
-      "sha256": "bf9ffec00e4478a391ee8849fbf016a2bc1dbabf9dce2b2508d7cca6376a7c93"
-    },
-    {
-      "id": "bmw-f12",
-      "body": "F12",
-      "name": "BMW M6 Coupe (F13)",
-      "author": "Car2022",
-      "license": "CC BY-SA 4.0",
-      "source": "https://sketchfab.com/3d-models/bmw-m6-coupe-f13-7ce498e8b9d74fd5afd362b95aa980ce",
-      "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f13.glb",
-      "size": 7121304,
-      "sha256": "bf9ffec00e4478a391ee8849fbf016a2bc1dbabf9dce2b2508d7cca6376a7c93"
+      "sha256": "bf9ffec00e4478a391ee8849fbf016a2bc1dbabf9dce2b2508d7cca6376a7c93",
+      "bodies": [
+        "F13",
+        "F12"
+      ]
     },
     {
       "id": "bmw-f15",
@@ -87,18 +82,11 @@
       "source": "https://sketchfab.com/3d-models/2015-bmw-x5-a2e7d663902e4be7bd170fdb9f333ad8",
       "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f15.glb",
       "size": 2433716,
-      "sha256": "4b27ac60e0ef5b0967602561d6721a831e683c4e5adc01cf49788a67bfa582cc"
-    },
-    {
-      "id": "bmw-f85",
-      "body": "F85",
-      "name": "BMW X5 (F15)",
-      "author": "ddiaz-design",
-      "license": "CC BY-NC-SA 4.0",
-      "source": "https://sketchfab.com/3d-models/2015-bmw-x5-a2e7d663902e4be7bd170fdb9f333ad8",
-      "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f15.glb",
-      "size": 2433716,
-      "sha256": "4b27ac60e0ef5b0967602561d6721a831e683c4e5adc01cf49788a67bfa582cc"
+      "sha256": "4b27ac60e0ef5b0967602561d6721a831e683c4e5adc01cf49788a67bfa582cc",
+      "bodies": [
+        "F15",
+        "F85"
+      ]
     },
     {
       "id": "bmw-f16",
@@ -109,18 +97,11 @@
       "source": "https://sketchfab.com/3d-models/2015-bmw-x6-f16-3e1551da01db4bfbb1ff6aa765cb4ff3",
       "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f16.glb",
       "size": 2306008,
-      "sha256": "f61927e8c9ced4f9ca50be7b3d79c9a0c7ee5efe54f2154b0b3e649b5a807fbc"
-    },
-    {
-      "id": "bmw-f86",
-      "body": "F86",
-      "name": "BMW X6 (F16)",
-      "author": "ddiaz-design",
-      "license": "CC BY-NC-SA 4.0",
-      "source": "https://sketchfab.com/3d-models/2015-bmw-x6-f16-3e1551da01db4bfbb1ff6aa765cb4ff3",
-      "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f16.glb",
-      "size": 2306008,
-      "sha256": "f61927e8c9ced4f9ca50be7b3d79c9a0c7ee5efe54f2154b0b3e649b5a807fbc"
+      "sha256": "f61927e8c9ced4f9ca50be7b3d79c9a0c7ee5efe54f2154b0b3e649b5a807fbc",
+      "bodies": [
+        "F16",
+        "F86"
+      ]
     },
     {
       "id": "bmw-f30",
@@ -131,18 +112,11 @@
       "source": "https://sketchfab.com/3d-models/bmw-f30-3426109189ae47c8a61f0214ee3acd33",
       "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f30.glb",
       "size": 6908384,
-      "sha256": "f53710893af7ab6dda4e153ec7aa414174349b29cbdff7188820d7df285ce2ce"
-    },
-    {
-      "id": "bmw-f35",
-      "body": "F35",
-      "name": "BMW 3 Series (F30)",
-      "author": "superscriptdev2",
-      "license": "CC BY 4.0",
-      "source": "https://sketchfab.com/3d-models/bmw-f30-3426109189ae47c8a61f0214ee3acd33",
-      "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f30.glb",
-      "size": 6908384,
-      "sha256": "f53710893af7ab6dda4e153ec7aa414174349b29cbdff7188820d7df285ce2ce"
+      "sha256": "f53710893af7ab6dda4e153ec7aa414174349b29cbdff7188820d7df285ce2ce",
+      "bodies": [
+        "F30",
+        "F35"
+      ]
     },
     {
       "id": "bmw-f31",
@@ -153,10 +127,13 @@
       "source": "https://sketchfab.com/3d-models/2014-bmw-3-series-f31-71746440f98d48ca9ea41ceeaa3504c7",
       "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f31.glb",
       "size": 5521104,
-      "sha256": "41000ad08dd49e61081897a4f29f081d45454b3c67516d6ae14b15d0f2e3c2ad"
+      "sha256": "41000ad08dd49e61081897a4f29f081d45454b3c67516d6ae14b15d0f2e3c2ad",
+      "bodies": [
+        "F31"
+      ]
     },
     {
-      "id": "bmw-f33",
+      "id": "bmw-f32",
       "body": "F33",
       "name": "BMW 4 Series Coupe (F32)",
       "author": "Game_mode",
@@ -164,18 +141,11 @@
       "source": "https://sketchfab.com/3d-models/2015-bmw-4-series-435i-m-sport-coupe-f32-46f6d79ba7824f468010c7e6397caab4",
       "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f32.glb",
       "size": 1477792,
-      "sha256": "cf9f1b308bf1cee823c86bd0aeeb1fd668a74c926839a452e6d1b0b692c57292"
-    },
-    {
-      "id": "bmw-f36",
-      "body": "F36",
-      "name": "BMW 4 Series Coupe (F32)",
-      "author": "Game_mode",
-      "license": "CC BY-NC 4.0",
-      "source": "https://sketchfab.com/3d-models/2015-bmw-4-series-435i-m-sport-coupe-f32-46f6d79ba7824f468010c7e6397caab4",
-      "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f32.glb",
-      "size": 1477792,
-      "sha256": "cf9f1b308bf1cee823c86bd0aeeb1fd668a74c926839a452e6d1b0b692c57292"
+      "sha256": "cf9f1b308bf1cee823c86bd0aeeb1fd668a74c926839a452e6d1b0b692c57292",
+      "bodies": [
+        "F33",
+        "F36"
+      ]
     },
     {
       "id": "bmw-f20",
@@ -186,18 +156,11 @@
       "source": "https://sketchfab.com/3d-models/2018-bmw-m140i-24f09cc46773424fb2a3922427f1c37d",
       "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f20.glb",
       "size": 2825012,
-      "sha256": "006e242f51ea59fd1e728ebfe6f99e312e223dd72fb39df374ffad6c5414b4e3"
-    },
-    {
-      "id": "bmw-f21",
-      "body": "F21",
-      "name": "BMW M140i (F20)",
-      "author": "ddiaz-design",
-      "license": "CC BY 4.0",
-      "source": "https://sketchfab.com/3d-models/2018-bmw-m140i-24f09cc46773424fb2a3922427f1c37d",
-      "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f20.glb",
-      "size": 2825012,
-      "sha256": "006e242f51ea59fd1e728ebfe6f99e312e223dd72fb39df374ffad6c5414b4e3"
+      "sha256": "006e242f51ea59fd1e728ebfe6f99e312e223dd72fb39df374ffad6c5414b4e3",
+      "bodies": [
+        "F20",
+        "F21"
+      ]
     },
     {
       "id": "bmw-f22",
@@ -208,18 +171,11 @@
       "source": "https://sketchfab.com/3d-models/2014-bmw-m235i-coupe-a347df8f1ba8404fabe46d87f8f8430b",
       "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f22.glb",
       "size": 6721344,
-      "sha256": "9633fb249652dcc3e55ef14ac9570fbd3772db716d77885edaa3b8a65271c62d"
-    },
-    {
-      "id": "bmw-f23",
-      "body": "F23",
-      "name": "BMW M235i Coupe (F22)",
-      "author": "ddiaz-design",
-      "license": "CC BY-NC-SA 4.0",
-      "source": "https://sketchfab.com/3d-models/2014-bmw-m235i-coupe-a347df8f1ba8404fabe46d87f8f8430b",
-      "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f22.glb",
-      "size": 6721344,
-      "sha256": "9633fb249652dcc3e55ef14ac9570fbd3772db716d77885edaa3b8a65271c62d"
+      "sha256": "9633fb249652dcc3e55ef14ac9570fbd3772db716d77885edaa3b8a65271c62d",
+      "bodies": [
+        "F22",
+        "F23"
+      ]
     },
     {
       "id": "bmw-f80",
@@ -230,7 +186,10 @@
       "source": "https://sketchfab.com/3d-models/2015-bmw-m3-f80-54b1070f2cda4dd4bd241d50bf9b2f6c",
       "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f80.glb",
       "size": 3054820,
-      "sha256": "a1c12909a81104834ea12a69eb123236458b5a75101867b7f2c81b1ed2520c66"
+      "sha256": "a1c12909a81104834ea12a69eb123236458b5a75101867b7f2c81b1ed2520c66",
+      "bodies": [
+        "F80"
+      ]
     },
     {
       "id": "bmw-f87",
@@ -241,7 +200,10 @@
       "source": "https://sketchfab.com/3d-models/bmw-m2-competition-f87-fabdf303e9ee4d4d83c2f302cf78d2ce",
       "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f87.glb",
       "size": 7347348,
-      "sha256": "62b139f26422c68eea14f926485f1ad8cb3691456c65ff798ae0150a81ba8b7f"
+      "sha256": "62b139f26422c68eea14f926485f1ad8cb3691456c65ff798ae0150a81ba8b7f",
+      "bodies": [
+        "F87"
+      ]
     }
   ]
 }
