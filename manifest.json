@@ -16,8 +16,8 @@
    "license": "unknown",
    "source": "https://github.com/Pa1ochka/BMW-Light-Show-models",
    "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f32.glb",
-   "size": 3669844,
-   "sha256": "28046dd5e5c83b07d58a9d59e6f2c9b3642748840e259b0394ed4e5808451497"
+   "size": 46397332,
+   "sha256": "aaf4b05dd7b4c190e3f298f9080be1ba7a867172b48b6bd8844cdf879951f3c3"
   },
   {
    "id": "bmw-f80",
@@ -34,8 +34,8 @@
    "license": "unknown",
    "source": "https://github.com/Pa1ochka/BMW-Light-Show-models",
    "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f80.glb",
-   "size": 4121680,
-   "sha256": "9fd994410cb7ba0b27f2a849768ea0bd7f4d282fa9f2479eb6ee6fcdd68d0a58"
+   "size": 39711840,
+   "sha256": "63c417efba7a843f63f193aa0c18ea84d3a59b4c692cccbc29c453ac602deb88"
   },
   {
    "id": "bmw-f87",
@@ -52,8 +52,8 @@
    "license": "unknown",
    "source": "https://github.com/Pa1ochka/BMW-Light-Show-models",
    "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f87.glb",
-   "size": 3853456,
-   "sha256": "47162b497ce5e1f5fd91d6c9a81ddfdfe5339d497ec2f04a565bbe61502a9888"
+   "size": 10135724,
+   "sha256": "407f018ffe7e119f02f0613d5ef9d8352eae6710a2e4fac4481b7189d74c368e"
   },
   {
    "id": "bmw-f10",
@@ -85,8 +85,8 @@
    "license": "unknown",
    "source": "https://github.com/Pa1ochka/BMW-Light-Show-models",
    "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f13.glb",
-   "size": 5585312,
-   "sha256": "59848a4f3783e66c61684933d50a3d7226078bece54e66cbb9e0b3f7e8dad47a"
+   "size": 9576644,
+   "sha256": "1a221dfffb23ab1e49225435fdafadd497a8efde4316e876fa411339021d3428"
   },
   {
    "id": "bmw-f01",
@@ -102,8 +102,8 @@
    "license": "unknown",
    "source": "https://github.com/Pa1ochka/BMW-Light-Show-models",
    "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f01.glb",
-   "size": 6028508,
-   "sha256": "b9b46ab63c61de727032e4d5e7c46196a9c51ffea6a2abe73a2384227e722c44"
+   "size": 7634236,
+   "sha256": "101d7989b495aa4fdfc71bb0e0fe8b4d2edf63937d13d33ddaff311fb5bd473f"
   },
   {
    "id": "bmw-f15",
@@ -117,8 +117,8 @@
    "license": "unknown",
    "source": "https://github.com/Pa1ochka/BMW-Light-Show-models",
    "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f15.glb",
-   "size": 1383240,
-   "sha256": "f9afb90be5c772132dd5b2fb766caf55f653fba2720e5eb6cc8423128094ddfc"
+   "size": 2184572,
+   "sha256": "1c131fca3885cf51081d106902ca287a1eed30e930c0cf40f24f28aea95ffc87"
   },
   {
    "id": "bmw-f16",
@@ -132,8 +132,8 @@
    "license": "unknown",
    "source": "https://github.com/Pa1ochka/BMW-Light-Show-models",
    "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f16.glb",
-   "size": 2124052,
-   "sha256": "f409c062e65478d912a02968f85f27c9b4fa9bdc4603ddf7b0f029b680b4a4fa"
+   "size": 4258932,
+   "sha256": "c00e80736e0656fe4ef17067ce58eab409441fa465a3d936ceb14b3986472bb2"
   }
  ]
 }
