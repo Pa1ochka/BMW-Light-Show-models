@@ -118,6 +118,431 @@
    "url": "https://raw.githubusercontent.com/Pa1ochka/BMW-Light-Show-models/main/models/bmw-f16.glb",
    "size": 4258932,
    "sha256": "c00e80736e0656fe4ef17067ce58eab409441fa465a3d936ceb14b3986472bb2"
+  },
+  {
+   "id": "cc-g20",
+   "name": "BMW 3 · G20/M340i",
+   "body": "G20",
+   "bodies": [
+    "G20",
+    "G21",
+    "G28"
+   ],
+   "source": "https://sketchfab.com/3d-models/bmw-m340i-modified-d2ab9d4eb0f540699ee404112dc822f5",
+   "credit": "BMW M340i Modified — VTDAT23 (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/g20-f7c28927.glb",
+   "size": 18827616,
+   "sha256": "f7c289271ee1dca6e449cd6bd05007f9037b7b8ff7a7b13baf3078369dc90ca4"
+  },
+  {
+   "id": "cc-g80",
+   "name": "BMW M3 · G80",
+   "body": "G80",
+   "bodies": [
+    "G80",
+    "G81"
+   ],
+   "source": "https://sketchfab.com/3d-models/2021-bmw-m3-competition-g80-a9027a26b7ee4da4b564d939b6c27559",
+   "credit": "2021 BMW M3 Competition (G80) — DisneyCars (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/g80-d8dae711.glb",
+   "size": 15727604,
+   "sha256": "d8dae711062ae2d190f0f199ca27960d21ddc86cb0fdf4755f8cc075b1b5e3e5"
+  },
+  {
+   "id": "cc-g82",
+   "name": "BMW M4 · G82",
+   "body": "G82",
+   "bodies": [
+    "G82",
+    "G83",
+    "G22",
+    "G23"
+   ],
+   "source": "https://sketchfab.com/3d-models/bmw-g80-m4-competition-7467017641b24a1782f23424116159a2",
+   "credit": "BMW G80 M4 Competition — Casacade Models (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/g82-6653891c.glb",
+   "size": 16020280,
+   "sha256": "6653891cb722461c8eeb4a5e23603dd859eab7d1a9dbaac0b2586bee4472379b"
+  },
+  {
+   "id": "cc-g30",
+   "name": "BMW 5 · G30",
+   "body": "G30",
+   "bodies": [
+    "G30",
+    "G31",
+    "G38"
+   ],
+   "source": "https://sketchfab.com/3d-models/bmw-5-series-sedan-g30-lci-c2910a4e0d154f2ebdc41e6265eaaac3",
+   "credit": "BMW 5-Series Sedan (G30) LCI — Mona x Supercars (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/g30-0dc3c9ef.glb",
+   "size": 3051296,
+   "sha256": "0dc3c9ef08a3edf799bf507061daa7eef56c3f6d5402489d393798a33bee84b7"
+  },
+  {
+   "id": "cc-f90",
+   "name": "BMW M5 · F90",
+   "body": "F90",
+   "bodies": [
+    "F90"
+   ],
+   "source": "https://sketchfab.com/3d-models/2018-bmw-m5-f90-5478e978bd634337adc8e3dc413fbfa3",
+   "credit": "2018 Bmw M5 F90 — Res1n (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/f90-a5bf37c6.glb",
+   "size": 11703204,
+   "sha256": "a5bf37c6b1c773b10e00febd72f58c83bc414bcc15c89269c4e4c114adfba042"
+  },
+  {
+   "id": "cc-g05",
+   "name": "BMW X5 · G05/X5 M",
+   "body": "G05",
+   "bodies": [
+    "G05",
+    "F95",
+    "G18"
+   ],
+   "source": "https://sketchfab.com/3d-models/bmw-x5-m-g05-4abeaa4dfee24ae5a49e12b624882e1b",
+   "credit": "BMW X5 M (G05) — Mona x Supercars (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/g05-dd480fee.glb",
+   "size": 13760352,
+   "sha256": "dd480feeb925024ad86037166279fd4a42fde88c678797468c8b2f27f15d9e2a"
+  },
+  {
+   "id": "cc-f96",
+   "name": "BMW X6 · G06/X6 M",
+   "body": "G06",
+   "bodies": [
+    "G06",
+    "F96"
+   ],
+   "source": "https://sketchfab.com/3d-models/bmw-x6-m-g06-9a1778479324447e881fef98c675ac58",
+   "credit": "BMW X6 M (G06) — Mona x Supercars (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/f96-0a2f78da.glb",
+   "size": 18380240,
+   "sha256": "0a2f78dad0eeaaa8c83f173301cbf1198f0476012950c596af2bc5af97fd58b0"
+  },
+  {
+   "id": "cc-g01lci",
+   "name": "BMW X3 · G01",
+   "body": "G01",
+   "bodies": [
+    "G01",
+    "F97",
+    "G08",
+    "G02",
+    "F98"
+   ],
+   "source": "https://sketchfab.com/3d-models/2024-bmw-x3-m40i-e8ed970ecc75468ebc0e2f34c42d9648",
+   "credit": "2024 BMW X3 M40i — 007 (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/g01lci-5f10224c.glb",
+   "size": 12247184,
+   "sha256": "5f10224c194d716642666ff55f581e4321c69087f5e6f4db83eb9d8eb6c2586c"
+  },
+  {
+   "id": "cc-g11",
+   "name": "BMW 7 · G11",
+   "body": "G11",
+   "bodies": [
+    "G11",
+    "G12"
+   ],
+   "source": "https://sketchfab.com/3d-models/bmw-7-series-m-short-c48115d498d24126a0c9215bd6602071",
+   "credit": "BMW 7-series M short — Sloftm_Carz (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/g11-fa90f54d.glb",
+   "size": 40194600,
+   "sha256": "fa90f54d74650b5740c82ab820af6c83807ab19f184dfcbff9c883fe07c76d4a"
+  },
+  {
+   "id": "cc-f31",
+   "name": "BMW 3 Touring · F31",
+   "body": "F31",
+   "bodies": [
+    "F31"
+   ],
+   "source": "https://sketchfab.com/3d-models/2014-bmw-3-series-f31-71746440f98d48ca9ea41ceeaa3504c7",
+   "credit": "2014 BMW 3 Series (F31) — DisneyCars (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/f31-d2288028.glb",
+   "size": 24931684,
+   "sha256": "d2288028206c08226fa7f9e20cf0bd3e6f83cc0682e2c324df82a0ead27770b3"
+  },
+  {
+   "id": "cc-f20",
+   "name": "BMW 1 · F20",
+   "body": "F20",
+   "bodies": [
+    "F20",
+    "F21"
+   ],
+   "source": "https://sketchfab.com/3d-models/2018-bmw-m140i-24f09cc46773424fb2a3922427f1c37d",
+   "credit": "2018 BMW M140i — Ddiaz Design (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/f20-3027c4af.glb",
+   "size": 1933960,
+   "sha256": "3027c4af89776f51ffa27e8146f87321a9ce4393fcf464352606cfe5edbc7305"
+  },
+  {
+   "id": "cc-f40",
+   "name": "BMW 1 · F40",
+   "body": "F40",
+   "bodies": [
+    "F40",
+    "F44"
+   ],
+   "source": "https://sketchfab.com/3d-models/bmw-m135i-f40-2020-251a944d5b5c4fdb967e09c79b2001c4",
+   "credit": "BMW M135i F40 2020 — Nieve5677 (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/f40-a8174f07.glb",
+   "size": 39167784,
+   "sha256": "a8174f074b96d897fb8681017827fc31b09d052ac504f72266691eb5a2ce293b"
+  },
+  {
+   "id": "cc-f22",
+   "name": "BMW 2 · F22 M235i",
+   "body": "F23",
+   "bodies": [
+    "F23",
+    "F22"
+   ],
+   "source": "https://sketchfab.com/3d-models/2016-bmw-m235i-f87-5abbc3bb38044837852393ede3f0636f",
+   "credit": "2016 BMW M235i (F87) — DisneyCars (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/f22-c805d4db.glb",
+   "size": 5867016,
+   "sha256": "c805d4db47b068fadcab4e2e08c0843b937b655243176ff75188805bad976858"
+  },
+  {
+   "id": "cc-g87",
+   "name": "BMW M2 · G87",
+   "body": "G87",
+   "bodies": [
+    "G87",
+    "G42"
+   ],
+   "source": "https://sketchfab.com/3d-models/bmw-m2-g87-free-125412579b244790b27b2a7839527c6e",
+   "credit": "BMW M2 g87 [Free] — Black Snow (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/g87-9223284e.glb",
+   "size": 10934440,
+   "sha256": "9223284eaed456d730cbfd9ad95f0c11a20e8763c0c1cb068ac97b32eb3c7e42"
+  },
+  {
+   "id": "cc-f06gc",
+   "name": "BMW 6 Gran Coupe · F06",
+   "body": "F06",
+   "bodies": [
+    "F06"
+   ],
+   "source": "https://sketchfab.com/3d-models/bmw-m6-gran-coupe-f132152d91dd41bda8ae806ad6e4a5d2",
+   "credit": "BMW M6 [Gran Coupe] — Black Snow (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/f06gc-3a6c9cc4.glb",
+   "size": 10770028,
+   "sha256": "3a6c9cc497e5eb7f56990d2e030c3399c782a8b03063a6a5ca7105b0740774d1"
+  },
+  {
+   "id": "cc-e60",
+   "name": "BMW 5 · E60/M5",
+   "body": "E60",
+   "bodies": [
+    "E60",
+    "E61"
+   ],
+   "source": "https://sketchfab.com/3d-models/bmw-m5-e60-02b103c91e0947cb940a769851e69dd6",
+   "credit": "BMW M5 (E60) — Mona x Supercars (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/e60-20813ff2.glb",
+   "size": 8839636,
+   "sha256": "20813ff2427cd94545f1cf72b4576f62f47539a4c4ca5c0d39684843add0cd92"
+  },
+  {
+   "id": "cc-e63",
+   "name": "BMW 6 · E63/M6",
+   "body": "E63",
+   "bodies": [
+    "E63",
+    "E64"
+   ],
+   "source": "https://sketchfab.com/3d-models/bmw-m6-e63-af2c44c1a844442ab66b7512aa791b4e",
+   "credit": "BMW M6 (E63) — Mona x Supercars (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/e63-dfb9938f.glb",
+   "size": 3415700,
+   "sha256": "dfb9938fb7728697b7a8f819498e66e66d48c080b65d68407be8b9ad19f9b0a8"
+  },
+  {
+   "id": "cc-e89",
+   "name": "BMW Z4 · E89",
+   "body": "E89",
+   "bodies": [
+    "E89"
+   ],
+   "source": "https://sketchfab.com/3d-models/bmw-z4-sdrive35is-e89-a832592a8ea941acacd70f4a8bfb451a",
+   "credit": "BMW Z4 sDrive35is (E89) — Mona x Supercars (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/e89-1ae736e1.glb",
+   "size": 754772,
+   "sha256": "1ae736e1d9a82f2b11d3e3c05c4e3fbc18cd95a8adf9f393c16eb41694b9f5b6"
+  },
+  {
+   "id": "cc-g29",
+   "name": "BMW Z4 · G29",
+   "body": "G29",
+   "bodies": [
+    "G29"
+   ],
+   "source": "https://sketchfab.com/3d-models/2019-bmw-z4-m40i-2c0efdb85b854a03ad8bfdc91698bcb1",
+   "credit": "2019 BMW Z4 M40i — 007 (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/g29-ba84d1de.glb",
+   "size": 7041204,
+   "sha256": "ba84d1de0f7ab93007c86f462cd0bc3d0c19fdef366c00fcffffeb6f889c8dc6"
+  },
+  {
+   "id": "cc-m8",
+   "name": "BMW 8 · G15/M8",
+   "body": "G15",
+   "bodies": [
+    "G15",
+    "G14",
+    "G16",
+    "F91",
+    "F92",
+    "F93"
+   ],
+   "source": "https://sketchfab.com/3d-models/bmw-m8-competition-ad28ea48399e496dae4a40ad299e72ce",
+   "credit": "Bmw M8 Competition — シRuletăシ (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/m8-11cf90ce.glb",
+   "size": 6595204,
+   "sha256": "11cf90ce9df7b0b45bc997a7bfba20f54e2908443bf4f6c05150d8378b9eeef5"
+  },
+  {
+   "id": "cc-xm",
+   "name": "BMW XM · G09",
+   "body": "G09",
+   "bodies": [
+    "G09"
+   ],
+   "source": "https://sketchfab.com/3d-models/bmw-xm-e307c3f1df9d40afafbb36f6f69c28d1",
+   "credit": "BMW XM — Mona x Supercars (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/xm-22908271.glb",
+   "size": 8782052,
+   "sha256": "22908271396da915b1e7d8bfac6eb5bf2d5b2071bdaba8d3738efa7acf1ab445"
+  },
+  {
+   "id": "cc-g26e",
+   "name": "BMW i4 · G26",
+   "body": "G26",
+   "bodies": [
+    "G26"
+   ],
+   "source": "https://sketchfab.com/3d-models/2022-bmw-i4-1f23525ab55746899e3645e3352981c2",
+   "credit": "2022 BMW i4 — tonielpro520 (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/g26e-b8016b46.glb",
+   "size": 13528252,
+   "sha256": "b8016b46277f1d886baccab893eef0a2812034b733b3f6460f192a105cd8a11e"
+  },
+  {
+   "id": "cc-i20",
+   "name": "BMW iX · I20",
+   "body": "I20",
+   "bodies": [
+    "I20"
+   ],
+   "source": "https://sketchfab.com/3d-models/2024-bmw-ix-b277d6b6109845ffb3cc5de325e71948",
+   "credit": "2024 BMW iX — DisneyCars (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/i20-6e62d087.glb",
+   "size": 7635200,
+   "sha256": "6e62d087cfceaf20bcab138d15185174fc5229e486f43334f9cbd4b7bf4a63cd"
+  },
+  {
+   "id": "cc-i12",
+   "name": "BMW i8 · I12",
+   "body": "I12",
+   "bodies": [
+    "I12",
+    "I15"
+   ],
+   "source": "https://sketchfab.com/3d-models/bmw-i8-c884666736f049c296044992107e12a7",
+   "credit": "BMW I8 — salza (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/i12-17ecd8e4.glb",
+   "size": 14906376,
+   "sha256": "17ecd8e4601e99098fbec292c9d73475c908d4f3fdca24b425cae32b1f053baf"
+  },
+  {
+   "id": "cc-f56",
+   "name": "MINI Cooper S · F56",
+   "body": "F56",
+   "bodies": [
+    "F56",
+    "F55",
+    "F57"
+   ],
+   "source": "https://sketchfab.com/3d-models/mini-cooper-s-facelift-2baca439d2494e02b99596014b49ebd3",
+   "credit": "Mini Cooper S Facelift — Mona x Supercars (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/f56-bbb61517.glb",
+   "size": 4176976,
+   "sha256": "bbb615170b3e3a91d3aed69d8efe23fa6da49abecad16d58b7322134e190b441"
+  },
+  {
+   "id": "cc-r56",
+   "name": "MINI JCW · R56",
+   "body": "R56",
+   "bodies": [
+    "R56",
+    "R55",
+    "R57",
+    "R58",
+    "R59"
+   ],
+   "source": "https://sketchfab.com/3d-models/2011-mini-john-cooper-works-r56-1b628ba826f04ba79823ef62dccaa0df",
+   "credit": "2011 Mini John Cooper Works (R56) — DisneyCars (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/r56-eb3c8929.glb",
+   "size": 5825276,
+   "sha256": "eb3c89294dc4b2c269e38446a91d631d18310177b46bb8a65805d352a8f72da1"
+  },
+  {
+   "id": "cc-f60",
+   "name": "MINI Countryman · F60",
+   "body": "F60",
+   "bodies": [
+    "F60"
+   ],
+   "source": "https://sketchfab.com/3d-models/mini-countryman-jcw-245e61c347da4912aa5d99a690a821b3",
+   "credit": "Mini Countryman JCW — Mona x Supercars (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/f60-a61ccab6.glb",
+   "size": 30881008,
+   "sha256": "a61ccab68c13b42f11bf9a97e28c644a4db509d34a273a2a6681735da88d64f5"
+  },
+  {
+   "id": "cc-a90",
+   "name": "Toyota Supra · A90",
+   "body": "J29",
+   "bodies": [
+    "J29",
+    "A90"
+   ],
+   "source": "https://sketchfab.com/3d-models/toyota-supra-mk5-a90-30528ef37af844919074498f979b9515",
+   "credit": "Toyota Supra MK5 A90 — lbrtwlk (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/a90-9e0119ec.glb",
+   "size": 22029936,
+   "sha256": "9e0119ecb42f47c6ce2cc44c275a1038995f69a7852dd9ffc777220202a93fcc"
+  },
+  {
+   "id": "cc-rr31",
+   "name": "Rolls-Royce Cullinan",
+   "body": "RR31",
+   "bodies": [
+    "RR31"
+   ],
+   "source": "https://sketchfab.com/3d-models/rolls-royce-cullinan-61f16a1d5be2403abcdd8fa552f730f7",
+   "credit": "Rolls Royce Cullinan — NewViStudios (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/rr31-54a3c420.glb",
+   "size": 563360,
+   "sha256": "54a3c4203a09aecc4fcfc873aed1e4e72e00cfe259a9b644d0e9c5dfa6a42ee9"
+  },
+  {
+   "id": "cc-rr4",
+   "name": "Rolls-Royce Ghost",
+   "body": "RR4",
+   "bodies": [
+    "RR4"
+   ],
+   "source": "https://sketchfab.com/3d-models/rolls-royce-ghost-1f614e803fc24946b83bdc2dd9926d62",
+   "credit": "Rolls Royce Ghost — kurojishi (Sketchfab), CC BY 4.0, изменена",
+   "url": "https://github.com/Pa1ochka/BMW-Light-Show-models/releases/download/cars-2/rr4-c407e2b6.glb",
+   "size": 6302836,
+   "sha256": "c407e2b682ed5605c0acb562e12c9e558d9a0bce0df18b44e2b0983c382922ef"
   }
  ]
 }

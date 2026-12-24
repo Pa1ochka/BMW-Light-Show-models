@@ -28,3 +28,5 @@ GLB: glTF 2.0, один буфер, встроенные текстуры, до 
 | `bmw-f01.glb` | BMW 7 · F01 | F01 F02 F03 F04 |
 | `bmw-f15.glb` | BMW X5 · F15/X5 M | F15 F85 |
 | `bmw-f16.glb` | BMW X6 · F16/X6 M | F16 F86 |
+
+Ещё 30 машин лежат в релизе [`cars-2`](https://github.com/Pa1ochka/BMW-Light-Show-models/releases/tag/cars-2). Авторы и лицензия: [CREDITS.md](CREDITS.md). Места огней записаны внутри файла: `asset.extras.lamps`.
